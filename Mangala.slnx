@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Mangala.Console/Mangala.Console.csproj" />
+  <Project Path="Mangala.Core/Mangala.Core.csproj" />
+  <Project Path="Mangala.Tests/Mangala.Tests.csproj" Id="0e716063-f403-4475-9a6c-966dd1dd6fae" />
+  <Project Path="Mangala.WinForms/Mangala.WinForms.csproj" Id="fab157af-7035-4c91-a8bf-aab4000ffe40" />
+</Solution>
